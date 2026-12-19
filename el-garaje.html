@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="El garaje de Tiflodigitales: utilidades para Windows que te sacan de un apuro, con lo que hace cada una, lo que necesita y la descarga.">
+<title>El garaje: utilidades que te sacan de un apuro | Tiflodigitales</title>
+<style>body{font-family:Georgia,'Segoe UI',Arial,sans-serif;font-size:1.15rem;line-height:1.7;margin:0;color:#14213d;background:#f4f6fb}
+header{background:#0b2a5b;color:#fff;border-bottom:8px solid #ffc400;padding:2rem 1rem}
+header h1{max-width:50rem;margin:0 auto;font-size:2rem;line-height:1.25;color:#fff;font-family:'Segoe UI',Arial,sans-serif}
+main{max-width:50rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h2{font-family:'Segoe UI',Arial,sans-serif;font-size:1.5rem;line-height:1.25;color:#0b2a5b;border-left:8px solid #ffc400;padding-left:.75rem;margin:2.5rem 0 1rem}
+h3{font-family:'Segoe UI',Arial,sans-serif;font-size:1.25rem;line-height:1.3;margin:2rem 0 .75rem;color:#0b2a5b}
+h4{font-family:'Segoe UI',Arial,sans-serif;font-size:1.1rem;line-height:1.3;margin:1.5rem 0 .5rem;color:#0b2a5b}
+nav{background:#fff;border:2px solid #0b2a5b;border-radius:.6rem;padding:.5rem 1.25rem 1rem;margin:1.5rem 0}
+nav h2{margin-top:1rem}
+a{color:#0b3d91;text-decoration:underline;text-underline-offset:.15em}
+a:hover{background:#fff3c4}
+a:focus{outline:3px solid #f5a000;outline-offset:2px;background:#fff3c4}
+h1:focus{outline:3px solid #f5a000;outline-offset:4px}
+ul,ol{padding-left:1.4rem}
+li{margin:.55rem 0}
+nav ul{padding-left:1.2rem}
+strong{color:#0b2a5b}
+code{font-family:Consolas,'Courier New',monospace;font-size:1rem;background:#e8edf7;padding:.1rem .3rem;border-radius:.2rem;color:#14213d}
+@media (prefers-color-scheme:dark){body{background:#0d1b36;color:#f2f5fb}main a{color:#ffd966}h2,h3,h4{color:#fff}strong{color:#ffd966}nav{background:#14264a;border-color:#ffc400}a:hover,a:focus{background:#2a3c63}code{background:#22304d;color:#f2f5fb}}
+</style>
+</head>
+<body>
+<header><h1 id="inicio" tabindex="-1">El garaje: utilidades que te sacan de un apuro</h1></header>
+<main>
+<p>En esta página vamos dejando los programas pequeños que hacemos para nosotros y que también te pueden servir a ti. Cada uno hace una cosa concreta y está pensado para manejarse con el teclado y con lector de pantalla, sin ratón.</p>
+<p>Cada ficha te cuenta lo que hace, lo que necesita para funcionar y cuánto ocupa el archivo. El LEEME va escrito aquí mismo, completo, para que lo puedas leer antes de descargar nada.</p>
+
+<nav aria-label="Utilidades publicadas">
+<h2 id="utilidades">Utilidades publicadas</h2>
+<ul>
+<li><a href="#duracion-audios">Duración total de una carpeta: medir audios</a></li>
+</ul>
+</nav>
+
+<h2 id="duracion-audios">Duración total de una carpeta: medir audios</h2>
+
+<h3 id="duracion-audios-que-hace">Qué hace</h3>
+<p>Suma la duración de todos los audios de una carpeta y te da el total escrito como se dice en voz alta: «1 hora, 23 minutos y 45 segundos». Justo debajo deja el total exacto con milésimas y el total en milisegundos, por si necesitas el dato preciso.</p>
+<p>Sirve cuando la duración total que enseña el Explorador de Windows no cuadra. Con muchos archivos se queda corta, porque no cuenta las milésimas de cada uno. Este programa suma la duración exacta de cada archivo y redondea una sola vez, al final.</p>
+<p>Si algún archivo no se puede medir, no lo esconde: lo avisa, dice cuál es y marca el total como parcial, para que no lo confundas con la duración de toda la carpeta.</p>
+
+<h3 id="duracion-audios-que-necesita">Qué necesita</h3>
+<ul>
+<li>Windows 11 de 64 bits. Está compilado para Windows de 64 bits y lo hemos probado en Windows 11.</li>
+<li>ffprobe, el medidor que viene con FFmpeg. Windows no lo trae de serie, así que hay que tenerlo instalado. Se descarga gratis, con su código fuente, en la web oficial: <a href="https://ffmpeg.org/download.html">página de descargas de FFmpeg (ffmpeg.org, en inglés)</a>.</li>
+<li>Si prefieres no buscar el archivo a mano, FFmpeg se instala desde el símbolo del sistema con el comando <code>winget install Gyan.FFmpeg</code>.</li>
+</ul>
+<p>El programa busca ffprobe a su lado, en sus subcarpetas <code>bin</code> y <code>ffmpeg\bin</code>, y en el PATH de Windows. Nunca lo busca en la carpeta que estás midiendo. Si no lo encuentra, lo dice y no mide: no se inventa ningún total.</p>
+
+<h3 id="duracion-audios-version">Versión, fecha y tamaño</h3>
+<p>Versión del <time datetime="2026-12-19">19 de diciembre de 2026</time>. El zip ocupa 178 KB (182.501 bytes) y lleva dentro el programa, este LEEME y el código fuente.</p>
+<p><a href="DuracionAudios-19-dic-2026.zip">Descargar DuracionAudios (zip, 178 KB)</a></p>
+<p>El archivo se llama DuracionAudios-19-dic-2026.zip. Se descomprime en una carpeta y se abre DuracionAudios.exe. No se instala.</p>
+
+<h3 id="duracion-audios-leeme">El LEEME, como va dentro del zip</h3>
+
+<h4 id="leeme-como-se-usa">Cómo se usa</h4>
+<ol>
+<li>Abre DuracionAudios.exe, con doble clic o con Intro sobre el archivo.</li>
+<li>Pulsa el botón «Elegir carpeta» y elige la carpeta. También puedes arrastrar una carpeta sobre la ventana del programa, o crear un acceso directo que lleve la carpeta como argumento.</li>
+<li>El programa mide y escribe el informe en el cuadro de texto.</li>
+<li>El botón «Copiar resultado», o Control más Mayúsculas más C, copia todo el informe al portapapeles. El programa lo avisa con un cuadro de diálogo que dice «Resultado copiado al portapapeles», y se cierra con Intro.</li>
+<li>Escape cierra el programa.</li>
+</ol>
+
+<h4 id="leeme-teclas">Teclas</h4>
+<ul>
+<li>Control más E: elegir carpeta.</li>
+<li>F5: volver a medir la misma carpeta.</li>
+<li>Control más Mayúsculas más C: copiar el informe, con aviso de que se ha copiado.</li>
+<li>Tab: pasar de un control a otro.</li>
+<li>Espacio: marcar o desmarcar «Incluir subcarpetas».</li>
+<li>Alt más A: menú Archivo. Alt más Y: menú Ayuda.</li>
+<li>Escape o Alt más F4: salir.</li>
+</ul>
+
+<h4 id="leeme-que-cuenta">Qué cuenta</h4>
+<ul>
+<li>Reconoce, entre otros, estos formatos de audio: mp3, wav, m4a, m4b, aac, flac, ogg, opus, wma, aif, aiff, ape, wv, caf, amr, mp2, ac3, dts y mka. Y estos de vídeo: mp4, m4v, mov, mkv, webm, avi, wmv y ts.</li>
+<li>Los archivos que no son de audio ni de vídeo se cuentan aparte, como omitidos.</li>
+<li>La casilla «Incluir subcarpetas» viene marcada. Si la desmarcas, mide solo los archivos que están directamente en la carpeta elegida.</li>
+<li>La suma se hace con la duración exacta de cada archivo, en microsegundos, y se redondea una sola vez, al final. Por eso el total no pierde milésimas aunque haya muchos archivos.</li>
+</ul>
+
+<h4 id="leeme-que-dice-el-informe">Lo que dice el informe</h4>
+<ul>
+<li>La carpeta medida, si incluye subcarpetas y qué ffprobe se ha usado.</li>
+<li>Cuántos archivos se han medido y cuántos se han omitido.</li>
+<li>El total escrito como se dice en voz alta, por ejemplo «1 hora, 23 minutos y 45 segundos». Justo debajo, el total exacto con milésimas y el total en milisegundos.</li>
+<li>Un aviso si algún archivo no se ha podido medir. En ese caso el total es parcial: es la suma de lo medido, no la duración de toda la carpeta.</li>
+<li>El detalle archivo por archivo, con la duración de cada uno o el motivo por el que no se pudo medir.</li>
+</ul>
+
+<h4 id="leeme-total-en-palabras">El total en palabras</h4>
+<p>La primera línea del resultado es el total escrito como se dice:</p>
+<ul>
+<li>1 hora, 23 minutos y 45 segundos</li>
+<li>17 minutos y 36 segundos</li>
+<li>45 segundos</li>
+</ul>
+<ul>
+<li>Si hay horas, salen las tres unidades, aunque los minutos o los segundos sean cero: «2 horas, 0 minutos y 0 segundos».</li>
+<li>Si no hay horas, empieza por los minutos. Si no hay ni horas ni minutos, solo los segundos.</li>
+<li>Singular y plural bien puestos: «1 minuto», «2 minutos».</li>
+<li>Las horas no se pasan a días: 30 horas se dicen «30 horas».</li>
+</ul>
+<p>La línea siguiente, «Total exacto», lleva las milésimas. Las dos líneas cuentan lo mismo: la primera para oírlo, la segunda para la precisión.</p>
+
+<h4 id="leeme-lo-que-no-hace">Lo que no hace</h4>
+<ul>
+<li>No modifica, mueve ni borra ningún archivo: solo los lee.</li>
+<li>No usa internet.</li>
+<li>No instala nada ni cambia ninguna configuración de Windows.</li>
+<li>No abre una ventana de consola.</li>
+</ul>
+
+<h4 id="leeme-aviso-de-windows">Si Windows muestra un aviso al abrirlo</h4>
+<p>El programa no está firmado digitalmente. Si al abrirlo Windows muestra un aviso de seguridad, no fuerces nada: para y cuéntanos qué dice exactamente, para decidir entre todos cómo seguir.</p>
+
+<h4 id="leeme-limite-conocido">Límite conocido</h4>
+<p>Cada archivo tiene un máximo de 30 segundos para medirse. Si uno tarda más, se marca como no medido y el total queda como parcial.</p>
+
+<h2 id="aviso">Aviso de responsabilidad de descarga</h2>
+<p>Estas utilidades las hacemos nosotros y las probamos antes de publicarlas. Son programas sin firma digital, así que Windows puede avisar la primera vez que los abres; es normal. No modifican nada de tu equipo: no instalan nada ni cambian configuraciones de Windows. Este, además, solo lee tus archivos. Si algo no funciona, escríbenos.</p>
+
+<h2 id="feedback">Si algo no funciona, cuéntanoslo</h2>
+<p>Escríbenos a <a href="mailto:tiflodigitales@gmail.com?subject=El%20garaje">tiflodigitales@gmail.com</a> o por WhatsApp al <a href="https://wa.me/34685616437">685 61 64 37</a>. Cuéntanos qué versión de Windows tienes, qué programa estabas usando y qué pasó. Si el programa enseña un mensaje de error, cópialo tal cual: con eso podemos reproducirlo.</p>
+
+<footer>
+<p>Más: <a href="./">Todos los episodios de Tiflodigitales</a></p>
+<p>Más: <a href="accesibilidad.html">Declaración de accesibilidad de esta web</a></p>
+<p><a href="#inicio">Volver arriba</a></p>
+</footer>
+</main>
+</body>
+</html>
