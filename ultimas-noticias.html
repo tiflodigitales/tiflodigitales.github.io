@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Noticias breves de accesibilidad y tiflotecnología de Tiflodigitales. Novedades de iOS 27.3 para VoiceOver.">
+<meta name="description" content="Noticias breves de accesibilidad y tiflotecnología de Tiflodigitales: novedades de lectores de pantalla, apps y productos de apoyo.">
 <title>Últimas noticias de tiflotecnología | Tiflodigitales</title>
 <style>body{font-family:Georgia,'Segoe UI',Arial,sans-serif;font-size:1.15rem;line-height:1.7;margin:0;color:#14213d;background:#f4f6fb}
 header{background:#0b2a5b;color:#fff;border-bottom:8px solid #ffc400;padding:2rem 1rem}
@@ -31,6 +31,27 @@ article h2:focus{outline:3px solid #b25400;outline-offset:4px}
 <main>
 <p>Novedades de accesibilidad y tiflotecnología, de la más reciente a la más antigua.</p>
 <!-- Cada nueva noticia va arriba, en su propio article, con una fecha y un identificador estable. -->
+<!--
+  CÓMO AÑADIR UNA NOTICIA
+  1. Va la primera, justo debajo de estos comentarios, en su propio article.
+  2. El h2 lleva un identificador corto, en minúsculas y sin acentos (por ejemplo "navilens"). Ese es el ancla que se enlaza desde los posts. El article se ata a él con aria-labelledby, y el h2 lleva tabindex="-1" para que el enlace deje el foco ahí.
+  3. Debajo del h2, la fecha: <p><time datetime="AAAA-MM-DD">d de mes de AAAA</time></p>.
+  4. El cuerpo, en párrafos. Las etiquetas que ya usamos van en <strong>: Qué es, Quién habla, Qué se cuenta, Duración e idioma, Permiso.
+  5. Al final, <h3 id="fuentes-IDENTIFICADOR">Fuentes</h3> y una lista con la fuente enlazada.
+  6. Actualizar la fecha de esta página en sitemap.xml.
+  No hay que tocar las noticias anteriores ni el resto de la página.
+-->
+<!-- Plantilla para copiar:
+<article aria-labelledby="IDENTIFICADOR">
+<h2 id="IDENTIFICADOR" tabindex="-1">TÍTULO</h2>
+<p><time datetime="AAAA-MM-DD">FECHA EN PALABRAS</time></p>
+<p>TEXTO.</p>
+<h3 id="fuentes-IDENTIFICADOR">Fuentes</h3>
+<ul>
+<li><a href="URL">TEXTO DEL ENLACE</a></li>
+</ul>
+</article>
+-->
 <article aria-labelledby="de-jaws-a-nvda">
 <h2 id="de-jaws-a-nvda" tabindex="-1">De JAWS a NVDA en el trabajo: la experiencia de una empresa, contada por su equipo de informática</h2>
 <p><time datetime="2026-12-16">16 de diciembre de 2026</time></p>
