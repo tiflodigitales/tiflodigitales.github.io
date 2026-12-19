@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <meta name="description" content="El garaje de Tiflodigitales: utilidades para Windows que te sacan de un apuro, con lo que hace cada una, lo que necesita y la descarga.">
 <title>El garaje: utilidades que te sacan de un apuro | Tiflodigitales</title>
 <style>body{font-family:Georgia,'Segoe UI',Arial,sans-serif;font-size:1.15rem;line-height:1.7;margin:0;color:#14213d;background:#f4f6fb}
@@ -35,12 +34,22 @@ code{font-family:Consolas,'Courier New',monospace;font-size:1rem;background:#e8e
 <p>Cada ficha te cuenta lo que hace, lo que necesita para funcionar y cuánto ocupa el archivo. El LEEME va escrito aquí mismo, completo, para que lo puedas leer antes de descargar nada.</p>
 
 <nav aria-label="Utilidades publicadas">
+<!-- Al añadir una ficha, añade aquí su enlace, con el mismo texto que su h2. -->
 <h2 id="utilidades">Utilidades publicadas</h2>
 <ul>
 <li><a href="#duracion-audios">Duración total de una carpeta: medir audios</a></li>
 </ul>
 </nav>
 
+<!--
+  PARA AÑADIR UNA UTILIDAD NUEVA
+  1. Copia el bloque <section aria-labelledby="..."> entero y pégalo justo debajo del anterior.
+  2. Cambia el identificador del h2 y todos los que empiezan por "duracion-audios-" y "leeme-", para que no se repitan.
+  3. Añade su línea a la lista "Utilidades publicadas", aquí arriba.
+  4. Sube el zip a la raíz del repositorio con el nombre del programa y la fecha, y pon ese nombre en el enlace de descarga.
+  5. El aviso de responsabilidad y el de contacto son comunes a todas: no hay que tocarlos.
+-->
+<section aria-labelledby="duracion-audios">
 <h2 id="duracion-audios">Duración total de una carpeta: medir audios</h2>
 
 <h3 id="duracion-audios-que-hace">Qué hace</h3>
@@ -128,9 +137,10 @@ code{font-family:Consolas,'Courier New',monospace;font-size:1rem;background:#e8e
 
 <h4 id="leeme-limite-conocido">Límite conocido</h4>
 <p>Cada archivo tiene un máximo de 30 segundos para medirse. Si uno tarda más, se marca como no medido y el total queda como parcial.</p>
+</section>
 
 <h2 id="aviso">Aviso de responsabilidad de descarga</h2>
-<p>Estas utilidades las hacemos nosotros y las probamos antes de publicarlas. Son programas sin firma digital, así que Windows puede avisar la primera vez que los abres; es normal. No modifican nada de tu equipo: no instalan nada ni cambian configuraciones de Windows. Este, además, solo lee tus archivos. Si algo no funciona, escríbenos.</p>
+<p>Estas utilidades las hacemos nosotros y las probamos antes de publicarlas. Son programas sin firma digital, así que Windows puede avisar la primera vez que los abres; es normal. No modifican nada de tu equipo: no instalan nada ni cambian configuraciones de Windows. Si algo no funciona, escríbenos.</p>
 
 <h2 id="feedback">Si algo no funciona, cuéntanoslo</h2>
 <p>Escríbenos a <a href="mailto:tiflodigitales@gmail.com?subject=El%20garaje">tiflodigitales@gmail.com</a> o por WhatsApp al <a href="https://wa.me/34685616437">685 61 64 37</a>. Cuéntanos qué versión de Windows tienes, qué programa estabas usando y qué pasó. Si el programa enseña un mensaje de error, cópialo tal cual: con eso podemos reproducirlo.</p>
