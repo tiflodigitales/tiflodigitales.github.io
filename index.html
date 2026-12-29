@@ -26,36 +26,53 @@ nav.menu-secciones{border:0;background:transparent;margin:1em 0;padding:0}
 nav.menu-secciones p{margin:0}
 section[aria-labelledby="episodios-por-plataforma"] h3{font-family:"Segoe UI",Arial,sans-serif;font-size:1.25rem;line-height:1.3;margin:2rem 0 .75rem;color:#0b2a5b}
 @media (prefers-color-scheme:dark){section[aria-labelledby="episodios-por-plataforma"] h3{color:#fff}}
+
+/* Menú del sitio, salto al contenido y secciones de la portada */
+a.salto-contenido{position:absolute;left:-9999px;top:0;background:#ffc400;color:#14213d;padding:.75rem 1rem;font-weight:bold;z-index:20}
+a.salto-contenido:focus{left:1rem;top:.5rem}
+nav.menu-sitio{background:#0b2a5b;border:0;border-radius:0;margin:0;padding:.5rem 1rem}
+nav.menu-sitio ul{max-width:50rem;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+nav.menu-sitio li{margin:0}
+nav.menu-sitio a{color:#fff;display:inline-block;padding:.6rem .3rem;min-height:44px;line-height:1.4}
+nav.menu-sitio a:hover,nav.menu-sitio a:focus{background:#ffc400;color:#14213d}
+nav.menu-sitio a[aria-current="page"]{background:#ffc400;color:#14213d;padding:.6rem .6rem;border-radius:.3rem}
+main:focus{outline:3px solid #f5a000;outline-offset:4px}
+nav.menu-secciones ul{list-style:none;padding-left:0}
+nav.menu-secciones li{margin:.35rem 0}
+footer.pie-sitio{max-width:50rem;margin:2.5rem auto 0;padding:1.5rem 1rem 3rem;border-top:4px solid #ffc400}
+footer.pie-sitio p{margin:.6rem 0}
 </style>
 <script data-goatcounter="https://tiflodigitales.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
 <header><h1 id="inicio" tabindex="-1">Tiflodigitales</h1></header>
-<main>
+<nav class="menu-sitio" aria-label="Menú del sitio">
+<ul>
+<li><a href="./" aria-current="page">Inicio</a></li>
+<li><a href="./#episodios">Episodios</a></li>
+<li><a href="cursos.html">Curso de JAWS</a></li>
+<li><a href="recursos-tiflotecnologia.html">Recursos</a></li>
+<li><a href="ultimas-noticias.html">Últimas noticias</a></li>
+<li><a href="./#contacto">Contacto</a></li>
+</ul>
+</nav>
+<main id="contenido" tabindex="-1">
 <p>Somos un proyecto de tiflotecnología para aprender a usar el iPhone y Windows con lector de pantalla.</p>
 <p>Aquí encontrarás los episodios del pódcast, cursos, guías y noticias de accesibilidad. La accesibilidad va primero: explicamos las cosas paso a paso, sin dar por hecho que puedes ver la pantalla o usar el ratón.</p>
 
-<p>Bienvenidos a Tiflodigitales. Aquí tienes los episodios del podcast con enlace directo en YouTube, Apple Podcasts, Spotify e iVoox.</p>
-<p>Elige tu plataforma en el menú. En el móvil, pulsa dos veces con un dedo sobre el título que dice «enlace» para abrirlo. En Windows, pulsa Intro sobre el enlace que quieras abrir.</p>
-<p>Nuevo: <a href="activar-voiceover-iphone.html">¿Cómo activar y desactivar VoiceOver en el iPhone?</a></p>
-  <p>Nuevo: <a href="nvda-o-jaws-cual-elegir.html">NVDA o JAWS: cuál elegir en Windows</a></p>
-  <p>Recursos: <a href="recursos-tiflotecnologia.html">Webs y noticias de tiflotecnología recomendadas</a></p>
-  <p>Cursos: <a href="cursos.html">Curso de JAWS en español, paso a paso</a></p>
-  <nav aria-label="Secciones de Tiflodigitales" class="menu-secciones"><p><a href="ultimas-noticias.html">Últimas noticias de tiflotecnología</a></p></nav>
-  <p>Garaje: <a href="el-garaje.html">Utilidades que te sacan de un apuro</a></p>
-  <p>Equipo: <a href="el-equipo.html">El equipo que usamos</a></p>
-  <p>Libro: <a href="libro-jaws.html">«Los lectores de pantalla: JAWS es tu amigo»: índice, capítulo de muestra y dónde comprarlo</a></p>
-  <p>Podcast: <a href="suscribete.html">Suscríbete al podcast en YouTube, Spotify, Apple Podcasts o iVoox</a></p>
-  <p>Correo: <a href="https://863af635.sibforms.com/serve/MUIFADGSj7WQqE4gB5vXQ85VX7TzNVNDNIO4SnUiSMlgOvYp8FrAhgrcAUJpWtFG5SeFPnxE8fc0FjJATTZDJXcslHMfNO-5wrSoAKwSBDkqJ-olnCtagQhNQnNv5rEuWYfotveRaZOSdX5hwtcRYrAy1t6RwoGkrDJaD2LwXgvkBDmc1gBch2zqHOTQjwYhJeOYe_xRfyVqa5grXA==">Suscríbete a las novedades por correo</a></p>
-<nav aria-label="Elige tu plataforma"><h2 id="plataformas">Elige tu plataforma</h2><ul>
-<li><a href="#youtube">YouTube</a></li>
-<li><a href="#apple">Apple Podcasts</a></li>
-<li><a href="#spotify">Spotify</a></li>
-<li><a href="#ivoox">iVoox</a></li>
+<nav class="menu-secciones" aria-label="Secciones de esta página">
+<ul>
 <li><a href="#empezar">Por dónde empezar</a></li>
-<li><a href="#listas">Listas de reproducción de YouTube</a></li>
+<li><a href="#que-encontraras">Qué encontrarás</a></li>
+<li><a href="#episodios">Episodios del pódcast</a></li>
+<li><a href="#noticias">Últimas noticias</a></li>
 <li><a href="#contacto">Contacto y redes</a></li>
-</ul></nav>
+<li><a href="#agradecimientos">Agradecimientos y apoyo</a></li>
+</ul>
+</nav>
+
+<section aria-labelledby="empezar">
 <h2 id="empezar">Por dónde empezar</h2>
 <p>¿Llegas nuevo? Estos episodios son un buen comienzo, uno por cada lector de pantalla, y el último para escuchar el podcast en el móvil.</p>
 <ul>
@@ -64,9 +81,35 @@ section[aria-labelledby="episodios-por-plataforma"] h3{font-family:"Segoe UI",Ar
 <li>Si usas Windows con NVDA: Lectores de pantalla y Windows: ¡Teclas mágicas! Abre programas al instante y más. Escúchalo en <a href="https://www.youtube.com/watch?v=RMUzhOIrQi4">YouTube</a>, <a href="https://podcasts.apple.com/es/podcast/lectores-de-pantalla-y-windows-teclas-m%C3%A1gicas-abre/id1716251368?i=1000689019535">Apple Podcasts</a>, <a href="https://open.spotify.com/episode/6dy0flgCSWB31j9RTFdW6T">Spotify</a>, <a href="https://www.ivoox.com/lectores-pantalla-windows-teclas-magicas-abre-audios-mp3_rf_139324935_1.html">iVoox</a></li>
 <li>Para escuchar el podcast en tu móvil: Apps de podcasts accesibles y gratis en español + tu playlist en Spotify. Escúchalo en <a href="https://www.youtube.com/watch?v=Igyjz5R9jZU">YouTube</a>, <a href="https://podcasts.apple.com/es/podcast/apps-de-podcasts-accesibles-y-gratis-en-espa%C3%B1ol-tu/id1716251368?i=1000804247177">Apple Podcasts</a>, <a href="https://open.spotify.com/episode/2ZnwO4nsD3ERl0Th9x7fam">Spotify</a>, <a href="https://www.ivoox.com/127911-apps-podcasts-accesibles-gratis-en-audios-mp3_rf_184451556_1.html">iVoox</a></li>
 <li>Si usas Windows con Narrador: <a href="https://www.youtube.com/playlist?list=PLLyTLlHgvjCIq4DTj-HqHFk4qjTrelj2r">Lista de reproducción de YouTube: Lectores de pantalla en Windows: NVDA, JAWS y Narrador paso a paso</a> (no hay episodio solo de Narrador)</li></ul>
-<section aria-labelledby="episodios-por-plataforma">
-<h2 id="episodios-por-plataforma">Episodios del pódcast por plataforma</h2>
+</section>
+
+<section aria-labelledby="que-encontraras">
+<h2 id="que-encontraras">Qué encontrarás</h2>
+<ul>
+<li>Nuevo: <a href="activar-voiceover-iphone.html">¿Cómo activar y desactivar VoiceOver en el iPhone?</a></li>
+<li>Nuevo: <a href="nvda-o-jaws-cual-elegir.html">NVDA o JAWS: cuál elegir en Windows</a></li>
+<li>Recursos: <a href="recursos-tiflotecnologia.html">Webs y noticias de tiflotecnología recomendadas</a></li>
+<li>Cursos: <a href="cursos.html">Curso de JAWS en español, paso a paso</a></li>
+<li><a href="ultimas-noticias.html">Últimas noticias de tiflotecnología</a></li>
+<li>Garaje: <a href="el-garaje.html">Utilidades que te sacan de un apuro</a></li>
+<li>Equipo: <a href="el-equipo.html">El equipo que usamos</a></li>
+<li>Libro: <a href="libro-jaws.html">«Los lectores de pantalla: JAWS es tu amigo»: índice, capítulo de muestra y dónde comprarlo</a></li>
+<li>Podcast: <a href="suscribete.html">Suscríbete al podcast en YouTube, Spotify, Apple Podcasts o iVoox</a></li>
+<li>Correo: <a href="https://863af635.sibforms.com/serve/MUIFADGSj7WQqE4gB5vXQ85VX7TzNVNDNIO4SnUiSMlgOvYp8FrAhgrcAUJpWtFG5SeFPnxE8fc0FjJATTZDJXcslHMfNO-5wrSoAKwSBDkqJ-olnCtagQhNQnNv5rEuWYfotveRaZOSdX5hwtcRYrAy1t6RwoGkrDJaD2LwXgvkBDmc1gBch2zqHOTQjwYhJeOYe_xRfyVqa5grXA==">Suscríbete a las novedades por correo</a></li>
+</ul>
+</section>
+
+<section id="episodios-por-plataforma" aria-labelledby="episodios">
+<h2 id="episodios">Episodios del pódcast por plataforma</h2>
+<ul id="plataformas">
+<li><a href="#youtube">Episodios en YouTube</a></li>
+<li><a href="#apple">Episodios en Apple Podcasts</a></li>
+<li><a href="#spotify">Episodios en Spotify</a></li>
+<li><a href="#ivoox">Episodios en iVoox</a></li>
+</ul>
 <p>Revisamos y actualizamos estas listas cada semana.</p>
+
+
 <h3 id="youtube">YouTube</h3><p>Episodios en vídeo en el canal de YouTube, del más nuevo al más antiguo.</p><ol>
 <li><a href="https://www.youtube.com/watch?v=pwmCnFSPMeE">El truco definitivo para tener tus webs preferidas siempre a mano</a></li>
 <li><a href="https://www.youtube.com/watch?v=vc5UYjEU26E">Olvidé mi contraseña de Apolo y Libros digitales: solución en 7 pasos</a></li>
@@ -473,7 +516,8 @@ section[aria-labelledby="episodios-por-plataforma"] h3{font-family:"Segoe UI",Ar
 <li><a href="https://www.ivoox.com/con-aplicacion-para-ios-omanager-descargo-audios-mp3_rf_136522845_1.html">Con la aplicación para iOS de Omanager descargo, guardo y comparto vídeos</a></li>
 </ol>
 </section>
-<h2 id="listas">Listas de reproducción de YouTube</h2><p>En estas listas los tutoriales se reproducen en formato vídeo en YouTube.</p>
+
+<h3 id="listas">Listas de reproducción de YouTube</h3><p>En estas listas los tutoriales se reproducen en formato vídeo en YouTube.</p>
 <ol>
 <li><a href="https://www.youtube.com/playlist?list=PLLyTLlHgvjCL7dG9MbEZFLLeF2WyRrWIl">Audacity: aprende y aplica.</a></li>
 <li><a href="https://www.youtube.com/playlist?list=PLLyTLlHgvjCK4ukUdCbH1XxMAnQL7OLIP">Utilizando la aplicación omanager para descargar archivos desde mi móvil.</a></li>
@@ -491,6 +535,18 @@ section[aria-labelledby="episodios-por-plataforma"] h3{font-family:"Segoe UI",Ar
 <li><a href="https://www.youtube.com/playlist?list=PLLyTLlHgvjCK_31CJQSkf4Qv5Pt-PG8aD">Editor pages accesible en iPhone y Mac</a></li>
 <li><a href="https://www.youtube.com/playlist?list=PLLyTLlHgvjCIjX13RLVrPbWIPl6E_0TVS">Fotos en iOS: organiza y etiqueta de forma accesible</a></li>
 </ol>
+
+<section aria-labelledby="noticias">
+<h2 id="noticias">Últimas noticias</h2>
+<ul>
+<li><a href="ultimas-noticias.html#sonos-27">Sonos 27: control por IA, altavoces portátiles como traseros y un gesto que puede chocar con VoiceOver</a> — <time datetime="2026-12-26">26 de diciembre de 2026</time></li>
+<li><a href="ultimas-noticias.html#navilens-metro-granada">El Metro de Granada ya tiene NaviLens en sus 26 paradas</a> — <time datetime="2026-12-24">24 de diciembre de 2026</time></li>
+<li><a href="ultimas-noticias.html#megapontes-espana">MegaPontes, la tienda portuguesa de tecnología accesible, ya vende en España</a> — <time datetime="2026-12-23">23 de diciembre de 2026</time></li>
+</ul>
+<p><a href="ultimas-noticias.html">Todas las noticias de tiflotecnología</a></p>
+</section>
+
+<section aria-labelledby="contacto">
 <h2 id="contacto">Contacto y redes</h2>
 <ul>
 <li><a href="https://wa.me/34685616437">Chatea con Tiflodigitales por WhatsApp</a></li>
@@ -504,11 +560,22 @@ section[aria-labelledby="episodios-por-plataforma"] h3{font-family:"Segoe UI",Ar
 <li><a href="https://www.facebook.com/profile.php?id=61571321921177">Página de Facebook</a></li>
 <li><a href="https://www.reddit.com/r/tiflodigitales/">Reddit r/tiflodigitales</a></li>
 </ul>
-<h2 id="agradecimientos">Agradecimientos</h2><p>¡Gracias por escucharnos y compartir tecnología inclusiva y accesible!</p>
-<p>Puedes apoyarnos con un me gusta, compartiendo y comentando. No dudes en enviarnos tus opiniones sobre el canal.</p><p>Versión 1.6 por plataforma</p>
+</section>
+
+<section aria-labelledby="agradecimientos">
+<h2 id="agradecimientos">Agradecimientos y apoyo</h2>
+<p>¡Gracias por escucharnos y compartir tecnología inclusiva y accesible!</p>
+<p>Puedes apoyarnos con un me gusta, compartiendo y comentando. No dudes en enviarnos tus opiniones sobre el canal.</p>
+<p>Si lo que hacemos te sirve, puedes apoyar el proyecto con una <a href="https://paypal.me/rebecajavier">aportación por PayPal</a>. Es voluntaria, y se destina al proyecto: la web, el alojamiento y el tiempo.</p>
+</section>
+</main>
+<footer class="pie-sitio">
+<p>Versión 1.6 por plataforma</p>
 <p>Si quieres volver a Tiflodigitales, guarda esta página.</p>
 <p>En Windows, con Chrome o Edge, pulsa Control más D. En el iPhone, en Safari, abre «Menú de página», elige «Añadir marcador a», selecciona «Favoritos» y toca «Guardar».</p>
-<p>Si lo que hacemos te sirve, puedes apoyar el proyecto con una <a href="https://paypal.me/rebecajavier">aportación por PayPal</a>. Es voluntaria, y se destina al proyecto: la web, el alojamiento y el tiempo.</p>
-<p>Más: <a href="accesibilidad.html">Declaración de accesibilidad de esta web</a></p>
-<p>Más: <a href="privacidad.html">Aviso de privacidad de la lista de correo</a></p>
-<p><a href="#inicio">Volver arriba</a></p></main></body></html>
+<p><a href="accesibilidad.html">Declaración de accesibilidad de esta web</a></p>
+<p><a href="privacidad.html">Aviso de privacidad de la lista de correo</a></p>
+<p><a href="#inicio">Volver arriba</a></p>
+</footer>
+</body>
+</html>

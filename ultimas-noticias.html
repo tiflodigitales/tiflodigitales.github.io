@@ -25,11 +25,38 @@ strong{color:#0b2a5b}
 
 article h2:focus{outline:3px solid #b25400;outline-offset:4px}
 @media (prefers-color-scheme:dark){article h2:focus{outline-color:#ffc400}}
+
+/* Menú del sitio, salto al contenido y secciones de la portada */
+a.salto-contenido{position:absolute;left:-9999px;top:0;background:#ffc400;color:#14213d;padding:.75rem 1rem;font-weight:bold;z-index:20}
+a.salto-contenido:focus{left:1rem;top:.5rem}
+nav.menu-sitio{background:#0b2a5b;border:0;border-radius:0;margin:0;padding:.5rem 1rem}
+nav.menu-sitio ul{max-width:50rem;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+nav.menu-sitio li{margin:0}
+nav.menu-sitio a{color:#fff;display:inline-block;padding:.6rem .3rem;min-height:44px;line-height:1.4}
+nav.menu-sitio a:hover,nav.menu-sitio a:focus{background:#ffc400;color:#14213d}
+nav.menu-sitio a[aria-current="page"]{background:#ffc400;color:#14213d;padding:.6rem .6rem;border-radius:.3rem}
+main:focus{outline:3px solid #f5a000;outline-offset:4px}
+nav.menu-secciones ul{list-style:none;padding-left:0}
+nav.menu-secciones li{margin:.35rem 0}
+footer.pie-sitio{max-width:50rem;margin:2.5rem auto 0;padding:1.5rem 1rem 3rem;border-top:4px solid #ffc400}
+footer.pie-sitio p{margin:.6rem 0}
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
 <header><h1 id="inicio" tabindex="-1">Últimas noticias</h1></header>
-<main>
+<nav class="menu-sitio" aria-label="Menú del sitio">
+<ul>
+<li><a href="./">Inicio</a></li>
+<li><a href="./#episodios">Episodios</a></li>
+<li><a href="cursos.html">Curso de JAWS</a></li>
+<li><a href="recursos-tiflotecnologia.html">Recursos</a></li>
+<li><a href="ultimas-noticias.html" aria-current="page">Últimas noticias</a></li>
+<li><a href="./#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<main id="contenido" tabindex="-1">
 <p>Novedades de accesibilidad y tiflotecnología, de la más reciente a la más antigua.</p>
 <!-- Cada nueva noticia va arriba, en su propio article, con una fecha y un identificador estable. -->
 <!--

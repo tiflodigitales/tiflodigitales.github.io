@@ -25,12 +25,39 @@ nav ul{padding-left:1.2rem}
 strong{color:#0b2a5b}
 code{font-family:Consolas,'Courier New',monospace;font-size:1rem;background:#e8edf7;padding:.1rem .3rem;border-radius:.2rem;color:#14213d}
 @media (prefers-color-scheme:dark){body{background:#0d1b36;color:#f2f5fb}main a{color:#ffd966}h2,h3,h4{color:#fff}strong{color:#ffd966}nav{background:#14264a;border-color:#ffc400}a:hover,a:focus{background:#2a3c63}code{background:#22304d;color:#f2f5fb}}
+
+/* Menú del sitio, salto al contenido y secciones de la portada */
+a.salto-contenido{position:absolute;left:-9999px;top:0;background:#ffc400;color:#14213d;padding:.75rem 1rem;font-weight:bold;z-index:20}
+a.salto-contenido:focus{left:1rem;top:.5rem}
+nav.menu-sitio{background:#0b2a5b;border:0;border-radius:0;margin:0;padding:.5rem 1rem}
+nav.menu-sitio ul{max-width:50rem;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+nav.menu-sitio li{margin:0}
+nav.menu-sitio a{color:#fff;display:inline-block;padding:.6rem .3rem;min-height:44px;line-height:1.4}
+nav.menu-sitio a:hover,nav.menu-sitio a:focus{background:#ffc400;color:#14213d}
+nav.menu-sitio a[aria-current="page"]{background:#ffc400;color:#14213d;padding:.6rem .6rem;border-radius:.3rem}
+main:focus{outline:3px solid #f5a000;outline-offset:4px}
+nav.menu-secciones ul{list-style:none;padding-left:0}
+nav.menu-secciones li{margin:.35rem 0}
+footer.pie-sitio{max-width:50rem;margin:2.5rem auto 0;padding:1.5rem 1rem 3rem;border-top:4px solid #ffc400}
+footer.pie-sitio p{margin:.6rem 0}
 </style>
 <script data-goatcounter="https://tiflodigitales.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
 <header><h1 id="inicio" tabindex="-1">El garaje: utilidades que te sacan de un apuro</h1></header>
-<main>
+<nav class="menu-sitio" aria-label="Menú del sitio">
+<ul>
+<li><a href="./">Inicio</a></li>
+<li><a href="./#episodios">Episodios</a></li>
+<li><a href="cursos.html">Curso de JAWS</a></li>
+<li><a href="recursos-tiflotecnologia.html">Recursos</a></li>
+<li><a href="ultimas-noticias.html">Últimas noticias</a></li>
+<li><a href="./#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<main id="contenido" tabindex="-1">
 <p>En esta página vamos dejando los programas pequeños que hacemos para nosotros y que también te pueden servir a ti. Cada uno hace una cosa concreta y está pensado para manejarse con el teclado y con lector de pantalla, sin ratón.</p>
 <p>Cada ficha te cuenta lo que hace, lo que necesita para funcionar y cuánto ocupa el archivo. El LEEME va escrito aquí mismo, completo, para que lo puedas leer antes de descargar nada.</p>
 
